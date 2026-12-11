@@ -1,6 +1,0 @@
-{
-  "name": "Flowdesk - Customer Support Platform",
-  "description": "Full-stack enterprise customer support and helpdesk management platform featuring real-time tickets, role-based workflows, live analytics, and omnichannel messaging.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
